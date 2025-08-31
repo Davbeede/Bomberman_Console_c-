@@ -10,8 +10,10 @@
         // stocke le caractère original pour pouvoir restaurer à Clear()
         private readonly Dictionary<(int x, int y), char> originalChars = new();
         
+        
         public IReadOnlyList<(int x, int y)> Positions => positions.AsReadOnly();
-        private char explosionChar = 'x';
+        private char explosionChar = '*';
+        public event Action onPlayerHit;
 
         // --- Constructeur ---
         public Explosion(IEnumerable<(int x, int y)> positions, TimeSpan duration, DateTime? startTimeUtc = null)
@@ -57,15 +59,31 @@
                 // sauvegarde le caractère original une seule fois
                 if (!originalChars.ContainsKey((x, y)))
                 {
-                    if(map[x,y] == 'P') {
-                        map[x, y] = Convert.ToChar("");
-                        onPlayerHit?.Invoke();  // TODO : A revoir les histoires d'abonnement / désabonnement et implémentations. Dans l'idée, ressemble à un try catch dédié sur lequel plusieurs objets / classe peuvent se greffer
-                    } 
+                    
                     originalChars[(x, y)] = map[x, y];
                 }
+                bool doitEcraser = false;
+                switch (map[x, y])
+                {
+                    case 'P': // joueur{
+                        onPlayerHit?.Invoke();  // TODO : A revoir les histoires d'abonnement / désabonnement et implémentations. Dans l'idée, ressemble à un try catch dédié sur lequel plusieurs objets / classe peuvent se greffer
+                       break; // ne pas écraser
+                    case '#': // mur solide
+                       break; // ne pas écraser
+                    case 'O': // bombe
+                        // TODO : déclencher l'explosion de la bombe (en chaîne)
+                        break; // ne pas écraser
+                    case '*': // déjà en explosion
+                    case ' ': // vide
+                        doitEcraser = true;
+                        break; // peut être écrasé
+                }
 
-                // écrase la case par le caractère d'explosion
-                map[x, y] = explosionChar;
+                if (doitEcraser)
+                {
+                    map[x, y] = explosionChar;
+                }
+                
                 
                 
             }
@@ -77,9 +95,15 @@
             foreach ((int x, int y) in positions)
               if (map[x, y] == '*')
               {
-                map[x, y] = ' ';
+                // remet le caractère original ou un espace si inconnu
+                  if (!originalChars.ContainsKey((x, y)))
+                  {
+                      originalChars[(x, y)] = ' ';
+                  } 
+                map[x, y] = originalChars[(x, y)];
               }
         }
+
 
         
     }

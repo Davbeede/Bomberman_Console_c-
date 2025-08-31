@@ -37,6 +37,8 @@ namespace BomberManConsole
                 UpdateBombs();
                 Render();
                 Thread.Sleep(60);
+                // Vérifie si le joueur est mort (Voir si le joueur à plusieur vies avec des power up)
+                
             }
         }
 
@@ -81,11 +83,25 @@ namespace BomberManConsole
             {
                 if (bomb.VaExploser())
                 {
-                    bomb.Explode(map);
-                 //   if Explosion.isActive()
-                 //  {
-                 //      Explosion.Clear(bomb);
-                 //  } 
+                    Explosion explosion = new Explosion(
+                        new List<(int x, int y)>
+                        {
+                            (bomb.Xb, bomb.Yb),
+                            (bomb.Xb + 1, bomb.Yb),
+                            (bomb.Xb - 1, bomb.Yb),
+                            (bomb.Xb, bomb.Yb + 1),
+                            (bomb.Xb, bomb.Yb - 1)
+                        },
+                        TimeSpan.FromMilliseconds(bomb.TempsExplosion)
+                    );
+                    // Abonnement de GameOver à l’événement
+                    explosion.onPlayerHit += GameOver;
+
+                    explosion.Draw(map);
+                    if (!explosion.IsActive())
+                    {
+                       explosion.Clear(map);
+                    } 
                  
                     bombs.Remove(bomb);  
                 }
@@ -105,6 +121,15 @@ namespace BomberManConsole
                 }
                 Console.WriteLine();
             }
+        }
+
+        private void GameOver()
+        {
+            Console.Clear();
+            Console.WriteLine("Game Over!");
+            Console.WriteLine("Press any key to exit...");
+            Console.ReadKey(true);
+            Environment.Exit(0);
         }
     }
 }

@@ -12,3 +12,4 @@ C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\
 C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.pdb
 C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.genruntimeconfig.cache
 C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\ref\BomberManConsole.dll
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.sourcelink.json

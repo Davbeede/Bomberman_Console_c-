@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BomberManConsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f591ce85989fc1003f542570a8dfd4b7e8a919ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("BomberManConsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BomberManConsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
