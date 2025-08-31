@@ -1,0 +1,14 @@
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\bin\Debug\net9.0\BomberManConsole.exe
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\bin\Debug\net9.0\BomberManConsole.deps.json
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\bin\Debug\net9.0\BomberManConsole.runtimeconfig.json
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\bin\Debug\net9.0\BomberManConsole.dll
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\bin\Debug\net9.0\BomberManConsole.pdb
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.AssemblyInfoInputs.cache
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.AssemblyInfo.cs
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.csproj.CoreCompileInputs.cache
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.dll
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\refint\BomberManConsole.dll
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.pdb
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\BomberManConsole.genruntimeconfig.cache
+C:\Users\Anael\RiderProjects\BomberManConsole\BomberManConsole\obj\Debug\net9.0\ref\BomberManConsole.dll
